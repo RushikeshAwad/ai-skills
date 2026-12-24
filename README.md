@@ -1,10 +1,6 @@
-# AI Skills
+# Receipt Splitter Canada
 
-Claude skills I built to solve everyday problems.
-
-## Receipt Splitter Canada
-
-Send a receipt and get a fair split, by who bought what.
+A Claude skill. Send a receipt and get a fair split, by who bought what.
 
 - Any group size, and more than one payer
 - Handles GST/HST item by item
